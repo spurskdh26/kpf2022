@@ -1,0 +1,5 @@
+data/
+.venv/
+codebook.csv
+.env
+.DS_Store
